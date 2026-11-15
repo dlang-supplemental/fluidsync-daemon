@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -34,6 +35,15 @@ FluidSync GUI daemon with shared memory state and simulated telemetry.
 link:https://dlang-supplemental.github.io/docs/fluidsync-daemon/[Explore the docs] ·
 link:https://github.com/dlang-supplemental/fluidsync-daemon/issues[Report Bug]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 

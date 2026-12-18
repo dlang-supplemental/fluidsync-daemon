@@ -8,16 +8,16 @@ on:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
 
     steps:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Install DMD + dub
+      - name: Install LDC + dub
         uses: dlang-community/setup-dlang@v2
         with:
-          compiler: dmd-latest
+          compiler: ldc-latest
 
       - name: Build
         run: dub build --build=release
